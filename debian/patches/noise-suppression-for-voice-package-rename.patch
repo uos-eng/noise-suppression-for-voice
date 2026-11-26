@@ -1,0 +1,25 @@
+diff --git a/debian/README.Debian b/debian/README.Debian
+index c371bca..8d06ea6 100644
+--- a/debian/README.Debian
++++ b/debian/README.Debian
+@@ -1,5 +1,5 @@
+-rnnoise-plugin-ladspa
+-=====================
++noise-suppression-for-voice-plugin-ladspa
++=========================================
+ 
+ Plugin Format
+ -------------
+diff --git a/debian/control b/debian/control
+index dca70fd..e48f1b0 100644
+--- a/debian/control
++++ b/debian/control
+@@ -13,7 +13,7 @@ Vcs-Browser: https://github.com/deepin-community/noise-suppression-for-voice
+ Vcs-Git: https://github.com/deepin-community/noise-suppression-for-voice.git
+ Rules-Requires-Root: no
+ 
+-Package: rnnoise-plugin-ladspa
++Package: noise-suppression-for-voice-plugin-ladspa
+ Architecture: any
+ Depends: ${shlibs:Depends}, ${misc:Depends}
+ Recommends: pipewire (>= 1.6.0), rtkit-daemon
